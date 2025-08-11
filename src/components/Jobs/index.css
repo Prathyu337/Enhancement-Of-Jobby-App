@@ -1,0 +1,143 @@
+/* src/components/Jobs/index.css */
+.jobs-container {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+.profile-container {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-image {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.jobs-filters {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2rem;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.search-container input[type='search'] {
+  flex-grow: 1;
+  padding: 0.5rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px 0 0 4px;
+}
+
+.search-container button {
+  background-color: #4f46e5;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-icon {
+  color: #ffffff;
+  font-size: 1.2rem;
+}
+
+.filter-section {
+  margin-bottom: 1rem;
+}
+
+.filter-section h3 {
+  margin-bottom: 0.5rem;
+  color: #2c364c;
+}
+
+.employment-types-list,
+.salary-range-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.employment-types-list li,
+.salary-range-list li {
+  margin-bottom: 0.5rem;
+}
+
+.jobs-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.jobs-items {
+  list-style-type: none;
+  padding: 0;
+}
+
+.job-item {
+  display: flex;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.job-item:hover {
+  background-color: #f1f5f9;
+}
+
+.company-logo {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-right: 1rem;
+}
+
+.job-details {
+  flex-grow: 1;
+}
+
+.job-details h2 {
+  margin: 0;
+  color: #2c364c;
+}
+
+.job-details p {
+  margin: 0.5rem 0;
+  color: #64748b;
+}
+
+.job-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #7e858e;
+}
+
+.no-jobs {
+  text-align: center;
+}
+
+.no-jobs img {
+  width: 200px;
+  margin-bottom: 1rem;
+}
+
+.no-jobs h2 {
+  color: #2c364c;
+}
